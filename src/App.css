@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.home{
+  background-color: brown;
+  padding: 1rem;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  background-color: darkolivegreen;
+  padding: 1rem;
+
+}
+.card{
+  flex: 1 1 calc(33.33% - 10px);
+  box-sizing: border-box;
+  background-color: darkcyan;
+  padding: 1rem;
+  margin: 1rem;
+}
+.nav{
+  background-color: lightcoral;
+  padding: 1rem;
+  margin: 1rem;
+}
